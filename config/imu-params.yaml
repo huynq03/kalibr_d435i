@@ -1,0 +1,6 @@
+accelerometer_noise_density: 0.001865
+accelerometer_random_walk: 0.0002
+gyroscope_noise_density: 0.0018685
+gyroscope_random_walk: 0.000004
+rostopic: /camera/imu
+update_rate: 400.0
