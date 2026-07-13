@@ -1,0 +1,9 @@
+[submodule "src/vins-application"]
+	path = src/vins-application
+	url = git@github.com:huynq03/vins-application.git
+[submodule "third_party/kalibr"]
+	path = third_party/kalibr
+	url = git@github.com:huynq03/kalibr.git
+[submodule "vins_fusion_config"]
+	path = vins_fusion_config
+	url = git@github.com:huynq03/VINS-Fusion.git
