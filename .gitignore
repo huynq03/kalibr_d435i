@@ -1,0 +1,11 @@
+# ROS bag files are large binary artifacts; keep them local.
+*.bag
+*.bag.active
+
+# Runtime/output files.
+data/vins_output/
+# Temporary/editor files.
+*.swp
+*.tmp
+__pycache__/
+.pytest_cache/

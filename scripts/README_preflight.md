@@ -3,7 +3,7 @@
 Run from project root:
 
 ```bash
-cd /home/huynq03/d435i_engcang_kalibr
+cd /home/huynq03/d345i_kalibr
 ```
 
 ## Order
@@ -53,7 +53,7 @@ Keep this terminal open.
 5. In another terminal, check topics/hz:
 
 ```bash
-cd /home/huynq03/d435i_engcang_kalibr
+cd /home/huynq03/d345i_kalibr
 ./scripts/04_check_topics_hz.sh
 ```
 

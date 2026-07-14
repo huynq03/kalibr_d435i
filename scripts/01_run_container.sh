@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_ROOT="/home/huynq03/d435i_engcang_kalibr"
+PROJECT_ROOT="/home/huynq03/d345i_kalibr"
 DATA_DIR="$PROJECT_ROOT/data"
 CONFIG_DIR="$PROJECT_ROOT/config"
 IMAGE_NAME="d435i-engcang-ros1"
